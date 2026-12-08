@@ -3,6 +3,30 @@
 > Versao final do assistente 1 (Gemini, Deep Research), em resposta a B_relatorio_auditoria_v2.md, colada na integra.
 > Nomes de servidores substituidos pelo cargo entre colchetes (repositorio publico).
 
+## Indice de verificacao da v3 (gatilhos da auditoria v2)
+
+> Bloco acrescentado pelo Claude Code em 2026-12-05. **Nao faz parte da resposta do Gemini**, que segue abaixo sem alteracoes.
+> Conferencia feita sobre o texto deste arquivo; links, normas e fontes externas nao foram abertos. A conferencia pode nao ser exaustiva.
+
+| Item | Situacao no texto | Onde e o que se ve |
+|---|---|---|
+| F3 | Parcial | 6.5 corrigido ("0800 726 0207 e 111"); 2.1 traz "0800 726 249223" (nota 23 colada em 2492) |
+| F4 | Parcial | 4.1 transcreve o caput do art. 20 (nao conferido no PDF); paragrafos seguem pendentes |
+| F16 | Parcial | Blogs e apostila nao aparecem mais; a rubrica ainda e aplicada de forma desigual (ver N2) |
+| F18 / N3 | Confirmado | 3.1 e 3.2: SRTE e SINE separados; sistemas da Caixa e atores sociais desmembrados |
+| N1 | **Nao confirmado** | Notas continuam coladas em anos e numeros (ex.: "2022-202410", "249223") |
+| N2 | Parcial | Ouvidoria, CMN, BCB e SENACON rebaixados; apps da periferia (P07, P08, P10) seguem "Alto" |
+| N4 | Parcial | Nucleo N01-N23 separado; periferia aparece como 40 atores (delta, 3) e como 45 (3.1, 5.7) |
+| N5 | Confirmado | 5.7: 9 linhas, um A por linha, N01-N23 presentes, periferia declarada fora |
+| N6 | Parcial | Fontes de blog e apostila removidas; textos oficiais nao conferidos |
+| N7 | Confirmado | 4.2: suboperadores marcados [INFERENCIA CONDICIONAL] |
+| N8 | Parcial | 4.1 numera as resolucoes 1.027 a 1.043; numeros e anos nao conferidos na fonte |
+| N9 | Confirmado | 4.3 e 5: sem "painel interativo" ou "grafico acima"; VIGOV so citada como removida |
+| N10 | Parcial | Declarado como conferido pelo Gemini; nenhuma fonte externa foi aberta nesta conferencia |
+| (c).4 | Confirmado | 7.1: tres lacunas criticas priorizadas |
+
+---
+
 Ecossistema Institucional, Operacional e Tecnológico do Atendimento ao Seguro-Desemprego na URA da Caixa Econômica Federal (v3 — Pós-Auditoria v2)
 Delta v2 -> v3 (Tratamento dos Gatilhos do audit_v2)
 Gatilho

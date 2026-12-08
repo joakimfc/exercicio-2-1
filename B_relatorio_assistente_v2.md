@@ -3,6 +3,35 @@
 > Versao 2 do assistente 1 (Gemini, Deep Research), em resposta a B_relatorio_auditoria_v1.md, colada na integra.
 > Nomes de servidores substituidos pelo cargo entre colchetes (repositorio publico).
 
+## Indice de verificacao da v2 (falhas F1-F19 da auditoria v1)
+
+> Bloco acrescentado pelo Claude Code em 2026-12-05. **Nao faz parte da resposta do Gemini**, que segue abaixo sem alteracoes.
+> Conferencia feita sobre o texto deste arquivo; links, normas e fontes externas nao foram abertos. A conferencia pode nao ser exaustiva.
+
+| Item | Situacao no texto | Onde e o que se ve |
+|---|---|---|
+| F1 | Parcial | Intro e 2.4 marcam [INFERENCIA]; 5.6 (SAC) e 4.2 (suboperadores) ainda afirmam vinculos sem a marca |
+| F2 | Confirmado | 2.1: grade de 2015-2019 e vigencia em 2026 declarada [NAO ENCONTRADO] |
+| F3 | **Nao confirmado** | 6.5 ainda traz "0800 726 0207 e 11124" (nota 24 colada em 111) |
+| F4 | Parcial | 4.1 cita "art. 20, par. 4"; sem texto literal do artigo; seguem notas coladas em numeros |
+| F5 | Parcial | 4.1 traz "art. 6, par. 2", mas apoiado tambem em fontes de blog (refs. 10 e 11) |
+| F6 | Confirmado | MO 43000 saiu do corpo; 3.1 (A05) usa as planilhas de execucao contratual |
+| F7 | Confirmado | 2.3: correcao por telefone "apenas para os produtos cartao de credito e habitacao" |
+| F8 | Parcial | 6.1 exclui o caso do 111; a materia do R7 continua em "Referencias citadas" |
+| F9 | Parcial | Oi isolada em 4.4; Infobip apoiada em agregador secundario (Atlas Publico) |
+| F10 | Confirmado | 4.4: Plansul e Indra "nao comprovam operacao da fila do Seguro-Desemprego" |
+| F11 | Confirmado | 4.1: o ETP "propoe regime de empreitada por preco unitario" |
+| F12 | Parcial | 5.3 marca [INFERENCIA]; 4.2 e 5.6 trazem atribuicoes sem a marca |
+| F13 | Parcial | 4.1 analisa o Decreto 13.135/2026; artigos nao conferidos na fonte |
+| F14 | Confirmado | 6.4: "sem que seja possivel ranquear ou quantificar" |
+| F15 | Confirmado | 6.2: sem "foco recorrente"; frequencia de falhas declarada [NAO ENCONTRADO] |
+| F16 | **Nao confirmado** | 3.2: A45 e "Alto" com "recorte SD [NAO ENCONTRADO]", contra a propria rubrica |
+| F17 | Confirmado | 3.1: grupos incluidos (A02-A04, A48-A53 e outros) |
+| F18 | **Nao confirmado** | A13 (8 sistemas), A59 (imprensa, DIEESE e OSCs), A54 e A55 seguem compostos |
+| F19 | Confirmado | 4.1: Lei 13.460/2017 e Lei 14.129/2021 incorporadas |
+
+---
+
 Ecossistema Institucional, Operacional e Tecnológico do Atendimento ao Seguro-Desemprego na URA da Caixa Econômica Federal (v2 — Pós-Auditoria)
 Tratamento da Auditoria (F1–F19)
 A tabela abaixo registra o tratamento dado a cada uma das 19 falhas apontadas na auditoria da v1 (2 P0, 14 P1 e 3 P2), indicando a opção adotada — (a) corrigir com texto novo, (b) defender com argumento contrário e evidência ou (c) marcar explicitamente como pendente / em-aberto — e as seções exatas em que cada ponto foi tratado nesta v2.

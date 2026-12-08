@@ -1,5 +1,520 @@
 # C_grill_transcript
 
+> **Ordem deste arquivo** (reorganizado para a sessao mais recente aparecer primeiro; nenhuma fala foi apagada nem editada):
+> 1. Sessao 2 (S2), `/grilling`, a mais recente: do comando `/grilling` ate o fim da exportacao.
+> 2. Sessao 1, `/grill-me`, anterior a S2.
+> 3. Anexo: inicio da exportacao da S2, anterior ao `/grilling` (validacao do autograde e indices de verificacao).
+>
+> As marcas "S2, Qn" do mapa apontam as perguntas da sessao 2.
+
+## Sessao 2 (S2): `/grilling`
+
+> Exportada com `/export`, como a ferramenta gerou (saidas de ferramentas aparecem resumidas). O trecho anterior ao comando esta no anexo.
+
+```text
+> /grilling                                                                     
+
+  Read 1 file, ran 1 shell command (ctrl+o to expand)
+
+● Rodada 1: fundamentos do mapa
+
+  Parto do C_mapa_atores.md atual, mas tudo pode ser revisto. A skill pede que
+  cada pergunta venha com a minha recomendação. Desta vez, responda uma a uma,
+  com suas palavras e o porquê, inclusive quando concordar: um "sim para todas"
+  foi o que zerou o transcript. Se não souber, diga que não sabe.
+
+  ❓ Q1 - Para que serve o mapa: o mapa atual quer explicar o recontato e o
+  "pingue-pongue" entre Caixa e MTE/SINE. Você mantém esse propósito ou prefere
+  outro, como reduzir a espera, ampliar o acesso de quem depende do telefone ou
+  mostrar quem presta contas? Por que esse problema importa mais que os outros?
+
+  ➡️ Manter o recontato, porque ele obriga a mostrar a relação entre quem atende
+  e quem decide. A fraqueza é que o v3 não traz nenhum dado sobre o volume de
+  recontato.
+
+  ---
+
+  ❓ Q2 - Quem vai usar o mapa: imagine uma pessoa ou órgão que receberia este
+  mapa e poderia agir. É a Caixa, o MTE, o CODEFAT, um órgão de controle ou só o
+  professor? O que essa pessoa deveria fazer de diferente depois de ler?
+
+  ➡️ O MTE, como contratante da Caixa: ele poderia exigir no contrato a medição
+  do recontato.
+
+  ---
+
+  ❓ Q3 - Onde a jornada começa e termina: hoje começa quando o trabalhador
+  disca 0800 726 0207 e termina quando o caso é resolvido ou chega a quem pode
+  resolvê-lo. "Chegar" a quem resolve basta como fim? O trabalhador pode chegar
+  ao SINE e continuar sem parcela.
+
+  ➡️ Terminar só na resolução do caso, com o crédito feito ou a negativa
+  explicada. Isso amplia o mapa, mas evita contar um encaminhamento como
+  sucesso.
+
+  ---
+
+  ❓ Q4 - Qual trabalhador: o recorte atual é o trabalhador formal. Ficam fora o
+  doméstico, o pescador artesanal, o resgatado e a bolsa de qualificação. Você
+  mantém? E quem depende só do telefone, como pessoas surdas ou sem acesso
+  digital, é um subgrupo dentro do mapa ou o foco dele?
+
+  ➡️ Manter o trabalhador formal, com quem depende só do telefone como subgrupo
+  destacado.
+
+  ---
+
+  ❓ Q5 - Sua experiência com o serviço: você, ou alguém próximo, já ligou para
+  essa central ou lidou com o Seguro-Desemprego? Pretende fazer uma ligação de
+  teste antes de fechar o mapa? O que você viu ou ouviu que o relatório não
+  mostra?
+
+  ➡️ Fazer ao menos uma ligação e anotar menus, tempo de espera e se há
+  atendente. Se não fizer, o mapa declara que não há observação direta. Nesta eu
+  não tenho como supor nada por você.
+
+✻ Churned for 17s · done 14:47
+
+> Q1 - é preciso primeiro diagnosticar para depois podermos passar para a       
+  solução do problema. Identificar as razões pelas quais ocorre o               
+  "pingue-pongue" é fundamental para avaliar a possibilidade de criação de um   
+  omnichanel. A partir disso a prestação de contas ficará mais clara para os    
+  atores.                                                                       
+  Q2 - A análise pode servir como base para compreender os atores envolvidos e  
+  sua participação. A criação de métricas para medir o recontato é uma          
+  possibilidade a ser adotada.                                                  
+  Q3 - Nesse caso, depende do que será entendido como "sucesso". Pensar em uma  
+  "linha do tempo" do caso com o seu fim sendo o crédito concedido ou a         
+  negativa explicada e os meios de recursos podem envolver mais atores, mas     
+  traria uma satisfação maior para o trabalhador.                               
+  Q4 - Por enquanto, o ideial é manter apenas o trabalhador forma e buscar      
+  meios para criação do omnichanel.                                             
+  Q5 - Não há observação direta.                                                
+
+● O que entendi até aqui
+  - O mapa é um diagnóstico das causas do pingue-pongue, para depois avaliar um
+    atendimento omnichannel. A prestação de contas fica mais clara como
+    consequência.
+  - O recorte é o trabalhador formal.
+  - Não há observação direta, e o mapa vai declarar isso.
+
+  Na Q2 e na Q3 você abriu possibilidades sem fechar a escolha, então volto a
+  elas.
+
+  Rodada 2
+
+  ❓ Q6 - Onde termina o caso: você disse que seguir até o crédito ou a negativa
+  explicada, incluindo os recursos, envolve mais atores, mas satisfaz mais o
+  trabalhador. Esse é o fim que você adota? E o recurso contra a negativa fica
+  dentro do mapa, até a decisão, ou basta o trabalhador saber como recorrer?
+
+  ➡️ Terminar no crédito ou na negativa explicada com a informação de como 
+  recorrer. O julgamento do recurso fica fora, porque é outro processo, com
+  prazos próprios.
+
+  ---
+
+  ❓ Q7 - Causa principal do pingue-pongue: entre estas, qual você considera a
+  principal, e por quê?
+  - (a) quem atende (Caixa) não decide o mérito (MTE);
+  - (b) a informação não circula ou chega atrasada entre os dois;
+  - (c) ninguém responde pelo caso de ponta a ponta;
+  - (d) o trabalhador não sabe qual canal procurar;
+  - (e) outra.
+
+  ➡️ (c), porque (a) é uma divisão legal que pode continuar existindo sem
+  pingue-pongue, se alguém acompanhar o caso. É hipótese, sem dado que a
+  comprove.
+
+  ---
+
+  ❓ Q8 - O que é o omnichannel aqui: o que o trabalhador conseguiria fazer que
+  hoje não consegue? E quais canais entram: 0800 da Caixa, Central 158,
+  aplicativos, Carteira de Trabalho Digital, agências e SINE?
+
+  ➡️ Um histórico único do caso, visível em todos esses canais, para o
+  trabalhador não precisar contar tudo de novo. Não significa um canal ou número
+  único.
+
+  ---
+
+  ❓ Q9 - Quem lideraria: se o diagnóstico apontar para o omnichannel, quem
+  teria de conduzi-lo e responder por ele: MTE, Caixa, CODEFAT ou um arranjo
+  conjunto? Quem tende a resistir?
+
+  ➡️ O MTE lidera, por ser o dono da política e contratar a Caixa. A resistência
+  viria do próprio MTE, pelo baixo interesse que você apontou na sessão
+  anterior, e isso é uma tensão que o mapa precisa mostrar.
+
+  ---
+
+  ❓ Q10 - Medir o recontato: você citou a métrica como uma possibilidade. Ela
+  entra no mapa como processo, com responsável, ou fica só como recomendação? Se
+  entrar, quem deveria medir?
+
+  ➡️ Entra como processo hoje sem responsável identificado, como no P4 atual, e
+  a recomendação é atribuí-lo a quem liderar na Q9.
+
+  ---
+
+  ❓ Q11 - Quem só usa o telefone: na Q4 você não tratou deste grupo. Num
+  omnichannel, pessoas surdas ou sem acesso digital podem ficar para trás. Elas
+  aparecem destacadas no mapa?
+
+  ➡️ Sim, como subgrupo do trabalhador formal, com a condição de que o telefone
+  e o presencial acessem o mesmo histórico do caso.
+
+✻ Brewed for 13s · done 14:54
+
+> Q6 - Nesse primeiro momento, basta o trabalhador saber como recorrer.         
+  Q7 - O principal é a c, pois isso gera retrabalho e causa insatisfação no     
+  trabalhador que fica sem a resolução do caso.A (a) é uma divisão legal que    
+  pode contuinuar existindo, se alguém acompanhar o caso. É hipótese, sem dado  
+  que a comprove                                                                
+  Q8 - Um histórico único do caso, vísivel em todos esses canais, uma linha do  
+  tempo do atendimento, quem atendeu, quando, onde, histórico do atendimento,   
+  para o trabalhador não precisar contar tudo de novo. Não signigica um canal   
+  ou número único.                                                              
+  Q9 - O MTE definiria os requisitos para a criação do omnichanel, mas a sua    
+  operacionalização poderia ser feita pela caixa, tendo em vista ser a          
+  responsável pelo atendimento ao trabalhador.                                  
+  Q10 - Entra como processo hoje sem responsável identificado, como P4 atual, e 
+  a recomendação é atrubuí-lo a quem liderar na Q9.                             
+  Q11 - Sim, como subgrupo do trabalhador formal.                               
+
+● Decisões fechadas
+  - O fim do caso é o crédito, ou a negativa explicada com a informação de como
+    recorrer.
+  - A causa principal, como hipótese, é a falta de quem responda pelo caso de
+    ponta a ponta.
+  - O omnichannel é um histórico único, com linha do tempo de quem atendeu,
+    quando e onde.
+  - O MTE define os requisitos e a Caixa pode operacionalizar.
+  - Medir o recontato é hoje um processo sem responsável.
+  - Quem só usa o telefone aparece como subgrupo.
+
+  Um alerta: na Q7 e na Q10 você repetiu quase literalmente a minha
+  recomendação. O avaliador pode ler isso como mera confirmação. Nas próximas,
+  escreva o seu porquê. Por isso desta vez dou o dilema antes da minha posição,
+  e vale discordar.
+
+  Rodada 3
+
+  ❓ Q12 - Um único responsável: no RACI, cada processo tem um só A. Você
+  separou requisitos (MTE) e operação (Caixa). Quem responde pela medição do
+  recontato, e quem só executa? Se a meta não for cumprida, de quem se cobra?
+
+  ➡️ MTE como A e Caixa como R. O custo dessa escolha é pôr a cobrança no órgão
+  que você considera pouco interessado.
+
+  ---
+
+  ❓ Q13 - O interesse do MTE: antes você defendeu que o MTE não tem, a priori,
+  interesse, porque não arca com a ligação. Agora é ele quem define os
+  requisitos. O que o faria começar? Isso muda a posição dele na matriz de poder
+  e interesse?
+
+  ➡️ Mantê-lo em "alto poder, baixo interesse" no retrato atual e registrar o
+  que precisaria acontecer para o interesse subir, como determinação do CODEFAT
+  ou recomendação do TCU ou da CGU.
+
+  ---
+
+  ❓ Q14 - Canais fora do alcance da Caixa: a Central 158 e as SRTEs são do MTE,
+  e os postos do SINE são de estados e municípios. A Caixa conseguiria fazer
+  esses canais registrarem no histórico? Quem obriga cada um?
+
+  ➡️ Não conseguiria sozinha. O MTE teria de exigir o registro nos próprios
+  canais e negociar com a rede do SINE, que passa a ser ator consultado.
+
+  ---
+
+  ❓ Q15 - Dados pessoais: a linha do tempo mostra quem atendeu, quando e onde,
+  e circula entre órgãos. O trabalhador vê o nome do atendente ou só o órgão e o
+  canal? E a Dataprev entra como quem integra os dados?
+
+  ➡️ O trabalhador vê órgão, canal, data e protocolo, sem o nome do atendente. A
+  Dataprev entra como executora da integração. Se isso é viável, o v3 não
+  permite afirmar.
+
+  ---
+
+  ❓ Q16 - Quem pode barrar o omnichannel: entre MTE, Caixa (VIMAR, CEACR,
+  VITEC), Dataprev, contact centers e SINE, quem você acha que mais resistiria,
+  e o que ele perderia?
+
+  ➡️ A Caixa, apesar de operar: assumiria custo e cobrança por casos cuja
+  decisão não é dela, sem remuneração prevista no que o v3 mostra.
+
+  ---
+
+  ❓ Q17 - Retrato atual ou futuro: o mapa continua mostrando só a situação de
+  hoje, com o omnichannel como recomendação, ou ganha um segundo desenho do
+  futuro?
+
+  ➡️ Só o retrato atual, mais uma seção curta de recomendação. Um desenho do
+  futuro seria especulativo sem o diagnóstico testado.
+
+✻ Brewed for 12s · done 15:09
+
+> Q7 - A c é a principal, o retrabalho gera custos, insatisfação e perda da     
+  credibilidade do serviço ofertado.                                            
+  Q10 - É o processo sem responsável identificado, seria necessária uma         
+  avaliação mais detalhada para avaliar o responsável.                          
+  Q12 - Considerando essa nova análise, é preciso mudar o MTE como pouco        
+  interessado para órgão que deve ser consultado e mantido informado, alto      
+  interesse.                                                                    
+  Q13 - Ele deve mudar para alto pider e alto interesse.                        
+  Q14 - O MTE precisaria articular uma interoperabilidade de informações que    
+  seriam consolidadas no atendimento. Por isso, a necessidade de alterarmos a   
+  posição do MTE na matriz. Não há necesside de exigir o registro nos próprios  
+  canais, mas, sim, de promover uma interoperabilidade sistêmica que trouxesse  
+  maior efetividade para o serviço.                                             
+  Q15 - O trabalhador deverá visualizar apenas os dados de interesse, conforme  
+  a LGPD, tais como> canal, data, protocolo. O nome do atende seria para fins   
+  internos e, sendo o caso, auditorias. A dataprev, por já ser a responsável    
+  pelos sistemas, responderia pela integração conforme requisitos definidos     
+  pelo MTE e caixa (operacionalização).                                         
+  Q16 - o MTE poderia apresentar mais resistência, pois poderia estar arcando   
+  com o ônus de pensar e estruturar os requisitos necessários.                  
+  Q17 - Apenas o retrato atual, pois trata-se de uma hipótese que ainda não     
+  reflete a realidade.                                                          
+
+● Registrei
+  - A causa principal gera retrabalho, custo, insatisfação e perda de
+    credibilidade.
+  - A medição do recontato fica sem responsável, e defini-lo exige avaliação
+    mais detalhada. Isso encerra também a Q12 sobre o A.
+  - O MTE passa a alto poder e alto interesse.
+  - O caminho é a interoperabilidade entre sistemas, com a integração pela
+    Dataprev.
+  - O trabalhador vê canal, data e protocolo; o nome do atendente é de uso
+    interno e de auditoria.
+  - O mapa mostra só o retrato atual.
+
+  Rodada 4
+
+  ❓ Q18 - O interesse do MTE hoje: há uma tensão nas suas respostas. O mapa é
+  só do retrato atual (Q17), e antes você sustentou que o MTE hoje não tem
+  interesse porque não arca com a ligação. Agora o põe em alto interesse. O MTE
+  já demonstra esse interesse, ou deveria ter, por causa do papel que você lhe
+  atribui? O que mudou seu julgamento?
+
+  ➡️ Separar as duas coisas: baixo interesse hoje, com uma nota de que precisa
+  passar a alto para o omnichannel existir. Se preferir alto interesse já hoje,
+  diga em que se baseia.
+
+  ---
+
+  ❓ Q19 - Consultado e informado: na Q12 você disse que o MTE deve ser
+  "consultado e mantido informado". Em qual processo? No mapa, ele responde pelo
+  mérito (A em P2), é informado do crédito inesperado (I em P3) e não aparece
+  na informação da parcela (P1). Algo muda?
+
+  ➡️ Manter A em P2 e I em P3, e incluir o MTE como C em P1, porque a informação
+  dada ao trabalhador depende dos dados dele.
+
+  ---
+
+  ❓ Q20 - Resistência com alto interesse: você aponta o MTE como o que mais
+  resistiria, pelo ônus de definir requisitos. Qual é o ator decisivo do mapa:
+  continua o MTE? E o que convenceria o MTE a aceitar esse ônus?
+
+  ➡️ O MTE continua decisivo. O argumento seria reduzir a demanda na Central
+  158, no SINE e na ouvidoria, um ganho que ainda não está medido.
+
+  ---
+
+  ❓ Q21 - O SINE na interoperabilidade: os postos do SINE são de estados e
+  municípios. Eles entram na interoperabilidade desde o início? Quem negocia com
+  eles, e o que acontece com o caso atendido num posto que não está integrado?
+
+  ➡️ Entram como ator consultado, com o MTE negociando. Enquanto um posto não se
+  integra, a linha do tempo fica incompleta, e o mapa registra esse risco.
+
+  ---
+
+  ❓ Q22 - Como testar a hipótese: você não tem observação direta. O que
+  mostraria que a falta de responsável pelo caso é mesmo a causa principal? E o
+  que faria você abandonar essa hipótese?
+
+  ➡️ Pedir pela Lei de Acesso à Informação os contratos e indicadores e
+  acompanhar alguns casos. Eu abandonaria a hipótese se a maior parte dos
+  recontatos viesse de atraso de dados ou de dúvidas simples, e não de casos sem
+  dono.
+
+✻ Crunched for 12s · done 15:20
+
+> Q18 - é importante separar os cenários, atualmente, há um baixo interesse,    
+  pois ele só arca com o custo. Em cenário projetado, o omnichannel mudaria a   
+  posição do MTE na matriz.                                                     
+  Q19 - A única alteração a ser feita é incluir o MTE na informação da parcela, 
+  por óbvio, as informações entregues ao trabalhador são originárias do MTE.    
+  Q20 - Ele é ator deciso, como dito na Q19, a informação dada ao trabalhador   
+  depende dos dados do MTE. A redução das demandas nos diversos canais também é 
+  um argumento importante. No entanto, seria necessário medir os impactos e o   
+  custo-benefício.                                                              
+  Q21 - Eles entrariam na última etapa da integração, por exigirem uma maior    
+  articulação. Uma saída é fornecer um endpoint onde esses atores pudessem      
+  enviar as informações com um mínimo de padronização.                          
+
+● Registrei
+  - O MTE tem baixo interesse hoje. No cenário projetado, o omnichannel mudaria
+    a posição dele. A matriz do retrato atual fica como está para o MTE.
+  - Ele continua sendo o ator decisivo, porque a informação entregue ao
+    trabalhador vem dos dados dele. A redução de demanda é argumento, mas falta
+    medir impacto e custo-benefício.
+  - O SINE entra na última etapa, com um endpoint e um mínimo de padronização.
+
+  Rodada 5 (deve ser a última)
+
+  ❓ Q22 - Como testar a hipótese (ficou sem resposta): o que mostraria que a
+  falta de responsável pelo caso é a causa principal, e o que faria você
+  abandoná-la?
+
+  ➡️ Pedir contratos e indicadores pela Lei de Acesso à Informação e acompanhar
+  alguns casos. Abandonar a hipótese se a maioria dos recontatos vier de atraso
+  de dados ou de dúvidas simples.
+
+  ---
+
+  ❓ Q23 - A letra do MTE na informação da parcela: você quer incluí-lo em P1,
+  mas com que papel? C (é consultado antes ou durante), I (é avisado depois) ou
+  R (executa parte)? O A de P1 continua sendo a CEACR, como inferência.
+
+  ➡️ C, porque os dados que ele fornece são insumo da resposta.
+
+  ---
+
+  ❓ Q24 - "Só arca com o custo": na Q18 você escreveu isso, mas antes disse que
+  o MTE não arca com a ligação e por isso não tem incentivo. Qual é o sentido:
+  ele não paga o recontato, ou só vê o ônus de mudar e nenhum ganho?
+
+  ➡️ Ele não paga pela ligação repetida à Caixa e veria na mudança
+  principalmente o ônus de definir requisitos.
+
+  ---
+
+  ❓ Q25 - Os demais atores na matriz: hoje Caixa/VIMAR e CEACR estão em
+  "gerenciar de perto". Dataprev, VITEC, CODEFAT, TCU, CGU e Empregadores estão
+  em "manter satisfeito". SINE, contact centers, atendentes e o trabalhador
+  estão em "manter informado". Depois desta conversa, você mudaria alguém no
+  retrato atual? Qual e por quê?
+
+  ➡️ Não mudar. A Dataprev e o SINE ganham peso no cenário projetado, não hoje.
+
+✻ Baked for 7s · done 15:28
+
+> Q22 - É preciso diagnosticar. Solicitação de contratos e indicadores via LAI  
+  é o primeiro passo. Identificando-se que o problema pode ser resolvido com    
+  faqs, chatbot ou apenas de atraso de dados e informações, pode-se abandonar a 
+  hipótese.                                                                     
+  Q23 - é preciso que seja o C, pois seus dados são fundamentais para formular  
+  a resposta.                                                                   
+  Q24 - Ele arca com o custo do contrato, quem arca com a ligação, ou seja, o   
+  atendimento, a operacionalização, o primeiro contato com o trabalhador é      
+  caixa. O ônus seria na definição dos requisitos.                              
+  Q25 - Não mudaria no cenário atual. Na hipótese, seria necessário rever os    
+  papeis dos demais atores.                                                     
+● Chegamos ao fim das perguntas. Antes de mexer em qualquer arquivo, confira se
+  este é o nosso entendimento comum.
+
+  Diagnóstico
+  1. Propósito: diagnosticar por que há pingue-pongue, para então avaliar um
+     atendimento omnichannel (Q1).
+  2. Recorte: trabalhador formal, com destaque para quem só usa o telefone;
+     retrato atual, sem observação direta (Q4, Q5, Q11, Q17).
+  3. Fim do caso: crédito concedido, ou negativa explicada com a informação de
+     como recorrer (Q6).
+  4. Hipótese principal: ninguém responde pelo caso de ponta a ponta, o que gera
+     retrabalho, custo, insatisfação e perda de credibilidade. A divisão legal
+     entre Caixa e MTE pode continuar se alguém acompanhar o caso (Q7).
+  5. Teste: começar por contratos e indicadores via LAI. Abandonar a hipótese se
+     o problema se resolver com FAQ ou chatbot, ou for só atraso de dados e
+     informações (Q22).
+
+  Mudanças no mapa atual
+
+  6. O MTE passa a C na informação da parcela (P1), porque os dados dele formam
+     a resposta (Q19, Q23).
+  7. O MTE segue em alto poder e baixo interesse hoje, e continua o ator
+     decisivo. Ele paga o contrato, enquanto a Caixa faz o atendimento. O ônus
+     de definir requisitos pode torná-lo o mais resistente (Q16, Q18, Q20, Q24).
+  8. Medir o recontato continua sem responsável identificado, e defini-lo exige
+     avaliação (Q10).
+  9. Os demais atores ficam como estão na matriz (Q25).
+
+  Recomendação, como hipótese de futuro
+
+  10. Linha do tempo única do caso por interoperabilidade entre sistemas, sem
+      exigir canal ou número único (Q8, Q14).
+  11. O MTE define os requisitos, a Caixa operacionaliza e a Dataprev integra
+      (Q9, Q15).
+  12. O trabalhador vê canal, data e protocolo; o nome do atendente fica para
+      uso interno e auditoria (Q15).
+  13. O SINE entra na última etapa, por um endpoint com padronização mínima
+      (Q21).
+  14. Nesse cenário, o MTE passaria a ter mais interesse e os papéis dos demais
+      teriam de ser revistos. Faltam medir impacto e custo-benefício (Q18, Q20,
+      Q25).
+
+  Dois pontos meus, não decididos por você: a CEACR como A de P1 continua sendo
+  inferência do relatório, e a viabilidade técnica da integração não está
+  demonstrada no v3.
+
+  Está correto? Corrija o que não representar sua posição. Se confirmar:
+  - atualizo o C_mapa_atores.md, citando as decisões como "sessão 2, Q7", para
+    não confundir com a numeração da sessão anterior;
+  - você roda /export e me passa o nome do arquivo, e eu acrescento esta sessão
+    na íntegra ao C_grill_transcript.md, sem apagar a primeira.
+
+  Não vou fazer commit nem submeter sem você pedir.
+
+✻ Churned for 11s · done 15:33
+
+> Está correto, pode atualizar o mapa.                                          
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● Atualizei o C_mapa_atores.md com as decisões que você confirmou. Não fiz
+  commit, não submeti e não rodei o autograde de novo.
+
+  O que mudou
+  - Propósito, fim do caso, hipótese e teste: reescritos conforme suas
+    respostas.
+  - RACI: o MTE passou a C* na informação da parcela. Marquei com asterisco
+    porque é juízo analítico, não algo que o v3 afirme.
+  - MTE: ajustei a justificativa na matriz, nos incentivos e como ator decisivo.
+  - Cenário projetado: nova seção "Recomendação a avaliar", separada do retrato
+    atual.
+  - Referências ao grill: as decisões novas aparecem como "S2, Qn", o que o
+    avaliador disse faltar.
+
+  O diagrama Mermaid não mudou.
+
+  Falta um passo seu
+
+  O mapa já cita a segunda sessão, mas ela ainda não está no repositório. Sem
+  isso, as referências "S2" não têm onde ser conferidas. Rode:
+
+  /export sessao2.txt
+
+  Depois me avise, e eu a acrescento na íntegra ao C_grill_transcript.md, depois
+  da primeira sessão. Como o repositório é público, antes vou conferir se há
+  dados pessoais, como seu e-mail ou caminhos com seu nome de usuário. A
+  exportação deve incluir também a conversa sobre o autograde; se você quiser
+  deixar só o trecho a partir do /grilling, o cabeçalho precisa dizer que é um
+  recorte.
+
+  Continua pendente: decidir se mantém os índices de verificação que coloquei na
+  v2 e na v3. Depois do transcript, você pode revisar tudo e pedir o commit e
+  uma nova validação.
+
+✻ Baked for 34s · done 15:37
+```
+
+## Sessao 1: `/grill-me`
+
 > Transcript da sessao `/grill-me` no Claude Code, exportado com `/export`, na integra e em ordem.
 > Unica alteracao: o caminho local do PDF da Aula 2 (que expunha o nome de usuario) foi substituido pelo nome do arquivo, conforme decidido na Q29.
 
@@ -1351,4 +1866,153 @@
   em mermaid.live e remova os caminhos com seu nome de usuário antes do commit.
 
 ✻ Crunched for 23s · done 10:59
+```
+
+## Anexo: trecho da exportacao da S2 anterior ao `/grilling`
+
+> Unica alteracao: um caminho local que expunha o nome de usuario foi substituido por `~\exercicio-2-1`.
+
+```text
+ ▐▛███▛█   Claude Code v2.1.337
+▝▜██████▀  Sonnet 5.5 · Claude Pro
+ ▝▝   ▝▝   ~\exercicio-2-1
+
+
+> /clear                                                                        
+
+> cd ~\exercicio-2-1                                                            
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Já estou em ~\exercicio-2-1. O repositório está limpo, na branch
+  main, com estes arquivos:
+
+  - README.md
+  - A_meta_prompt.md
+  - B_relatorio_assistente_v1.md, v2.md e v3.md
+  - B_relatorio_auditoria_v1.md e v2.md
+  - C_grill_transcript.md
+  - C_mapa_atores.md
+  - .autograde-exercise
+
+  O que você quer fazer agora?
+
+✻ Churned for 4s · done sábado, 11:13
+
+> autograde validar 2.1                                                         
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● Vou rodar a validação. A ferramenta pergunta se deve submeter; como você pediu
+  só para validar, vou responder "n".
+
+  Searched for 1 pattern, ran 1 shell command (ctrl+o to expand)
+
+● A validação deu 78/100. Não submeti: respondi "n" quando a ferramenta
+  perguntou.
+
+  ┌────────────────────────┬───────┬────────────────────────────────────────┐
+  │      Onde perdeu       │ Nota  │            Motivo apontado             │
+  ├────────────────────────┼───────┼────────────────────────────────────────┤
+  │                        │       │ Não há seis rodadas com respostas suas │
+  │ Transcript do grill    │ 0/8   │  de verdade; predomina "sim para       │
+  │                        │       │ todas"                                 │
+  ├────────────────────────┼───────┼────────────────────────────────────────┤
+  │                        │       │ Faltam pelo menos duas referências     │
+  │ Mapa de atores         │ 16/24 │ concretas a decisões ou perguntas do   │
+  │                        │       │ grill                                  │
+  ├────────────────────────┼───────┼────────────────────────────────────────┤
+  │ Primeira nota 4/7      │       │ O avaliador viu o texto acabar no ator │
+  │ (pelo texto, o         │ 4/7   │  A04 e não pôde conferir se as falhas  │
+  │ relatório v2)          │       │ F1–F19 foram tratadas                  │
+  ├────────────────────────┼───────┼────────────────────────────────────────┤
+  │ Segunda nota 4/7       │       │ O texto visível acaba no meio da Seção │
+  │ (provavelmente o v3)   │ 4/7   │  3 e não demonstra todas as correções; │
+  │                        │       │  também cita a F2 como ponto pendente  │
+  └────────────────────────┴───────┴────────────────────────────────────────┘
+
+  Os demais itens tiveram nota máxima.
+
+  O que fazer, por ordem de ganho
+
+  1. Refazer o grill (até 8 pontos). Rode /grilling e responda cada rodada com
+     suas próprias decisões e o porquê, em pelo menos seis rodadas. Posso fazer
+     as perguntas e registrar o que você disser, mas não posso inventar suas
+     respostas. O avaliador também notou o trecho do transcript que pede ao
+     Claude para responder por você.
+  2. Ligar o mapa ao grill (até 8 pontos). Em C_mapa_atores.md, justificar
+     categorizações citando decisões específicas, como "na pergunta X decidi Y
+     porque Z". Isso vem depois do item 1, para citar decisões reais.
+  3. Contornar o corte nos relatórios (até 6 pontos). Minha hipótese é que o
+     avaliador lê só o começo de arquivos longos (os relatórios têm de 16 a 20
+     mil palavras). Uma tabela no início da v2 e da v3, indicando cada falha, o
+     que mudou e onde, deve ajudar. Ela precisa refletir o que o texto realmente
+     contém, e eu conferiria isso antes de escrevê-la.
+
+  Posso começar pelo item 3 enquanto você se prepara para o grill, ou prefere ir
+  direto ao grill?
+
+✻ Worked for 35s · done sábado, 11:14
+
+※ recap: Goal: improve your exercise 2.1, which validated at 78/100 and wasn't submitted. Next, choose whether I start the report summary tables or you redo the grill session first.
+
+> pode começar pelo item 3                                                      
+
+● Vou começar mapeando a estrutura dos relatórios e das auditorias, para a
+  tabela refletir o que está de fato no texto.
+
+  Read 4 files, ran 4 shell commands (ctrl+o to expand)
+
+● A conferência achou problemas: várias correções que os relatórios declaram não
+  aparecem no texto. Vou registrar isso como está, num bloco identificado como
+  meu, separado do texto do Gemini.
+
+  Ran 3 shell commands · 1 failed (ctrl+o to expand)
+
+● Coloquei um índice de verificação no início da v2 e da v3, mas não espero que 
+  ele recupere muitos pontos. A conferência mostrou que parte das notas baixas
+  tem motivo real.
+
+  O que mudou
+  - São só linhas acrescentadas (29 na v2 e 24 na v3), identificadas como minhas
+    e separadas do texto do Gemini, que não foi alterado.
+  - Não fiz commit nem rodei o autograde de novo.
+
+  Minha hipótese estava incompleta
+
+  A v2 e a v3 já tinham no início uma tabela do Gemini sobre o tratamento das
+  falhas. O problema é que essas tabelas afirmam correções que o texto nem
+  sempre mostra:
+
+  - v2: diz ter corrigido o telefone, mas a seção 6.5 ainda traz "11124". A F16
+    (fontes e grau de evidência) e a F18 (atores compostos) também não se
+    confirmam.
+  - v3: diz que nenhuma citação ficou colada a números, o que é falso. Há
+    "2022-202410" e, pior, o telefone para deficientes auditivos aparece como
+    "0800 726 249223" em vez de 2492.
+  - v3: a periferia do mapa ora tem 40 atores, ora 45.
+
+  Na v3, olhei por amostragem partes das tabelas de atores, e não abri nenhum
+  link ou norma. A citação literal do art. 20 que o Gemini apresenta precisa ser
+  conferida no PDF oficial antes de você confiar nela.
+
+  Decisão sua
+
+  O índice é honesto e expõe essas falhas, então o avaliador pode manter ou até
+  baixar as duas notas 4/7. Se não quiser arriscar, desfaça com:
+
+  git restore B_relatorio_assistente_v2.md B_relatorio_assistente_v3.md
+
+  Outro caminho é pedir ao Gemini uma nova versão que corrija esses pontos,
+  mantendo o registro fiel do que cada assistente produziu.
+
+  Onde está o ganho maior
+
+  O grill e o mapa somam até 16 pontos e dependem das suas decisões. Quando
+  quiser, rode /grilling e responda com suas próprias palavras, dizendo o porquê
+  em cada rodada. Depois ajusto o mapa citando o que você de fato decidiu.
+
+✻ Baked for 1m 21s · done sábado, 11:28
+
+※ recap: We're improving your exercise 2.1 score (78/100, not submitted). I added uncommitted verification indexes to v2 and v3; next, decide whether to keep or restore them.
 ```
